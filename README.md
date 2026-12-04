@@ -17,7 +17,7 @@
 
 <h2 align="center">Personal Overview</h2>
 
-- ⚙️ Tinkering around with **Microcontrollers & Embedded Systems** such as (_ATMega328P, ESP32, ESP8266, Arduino_)
+- ⚙️ Tinkering around with **Microcontrollers & Embedded Systems**
 - 📽️ Previous university projects: [**Greenhouse Environment Controller**](https://github.com/rajamsumeer/Project_2ndYear)
 - 🤔✍️ Currently learning: **too many things at once**
 - In the process of cleaning up my Github...
