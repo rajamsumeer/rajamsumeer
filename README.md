@@ -19,7 +19,7 @@
 
 - ⚙️ Tinkering around with **Microcontrollers & Embedded Systems** such as (_ATMega328P, ESP32, ESP8266, Arduino_)
 - 📽️ Previous university projects: [**Greenhouse Environment Controller**](https://github.com/rajamsumeer/Project_2ndYear)
-- 🤔✍️ Currently learning: **Processing**
+- 🤔✍️ Currently learning: **too many things at once**
 - In the process of cleaning up my Github...
 <p align="center">
 <code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"></code>
